@@ -1,165 +1,102 @@
-```markdown
-<div align="center">
+# Hi 👋 I'm Ujjwal Kumar Karn
 
-# Hi 👋, I'm Ujjwal Kumar Karn
+<img align="right" alt="AI Engineer" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
-### AI Engineer • Full Stack Developer • Electronics & Communication Engineer
+###  AI Enthusiast | Electronics & Communication Engineer
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="450"/>
+🔹 IEEE Best Paper Award Recipient
 
-Building AI-powered applications, RAG systems, intelligent assistants, and modern web solutions.
+🔹 Published Researcher in AI-Driven Educational Technology
 
-</div>
+🔹 Building LLM Applications, RAG Systems, AI Agents & Computer Vision Solutions
 
----
+🔹 Experience in FastAPI, React, Python, Deep Learning & Generative AI
 
-## 🚀 About Me
+🔹 Passionate about AI for Education, Agriculture, Automation and Real-World Impact
 
-- 🎓 Electronics & Communication Engineering Student
-- 🤖 Passionate about Artificial Intelligence & Large Language Models
-- 💡 Building AI Agents, RAG Applications, and Full Stack Projects
-- 🌱 Currently learning Agentic AI, LangGraph, and Production AI Systems
-- ⚡ Love turning ideas into real-world applications
-- 📫 Open to internships, collaborations, and innovative projects
+🔹 IEEE Published Researcher
 
----
+  <p>
+  Passionate about building intelligent systems, web apps, and AI-powered tools.
+</p>
+
+
+📍 Nepal 🇳🇵
 
 ## 🛠️ Tech Stack
 
 ### Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,javascript,html,css,c,cpp" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Frontend
+### Frameworks & Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
-</p>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=FastAPI&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### Backend
+### AI / ML
 
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs" />
-</p>
-
-### Database & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
-</p>
-
-### AI & Development
-
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- AI Agents
-- Prompt Engineering
-- FastAPI Development
-- REST APIs
-- Vector Search
-- Document Intelligence
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7B42F6?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-F97316?style=for-the-badge)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-00BCD4?style=for-the-badge)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-00C4CC?style=for-the-badge)
 
 ---
-
-## 📌 Featured Projects
-
-### 🤖 AI Document Analyzer
-AI-powered document processing tool that analyzes PDFs and text files using modern LLMs.
-
-### 💬 RAG Assistant
-Retrieval-Augmented chatbot capable of answering questions from custom knowledge bases.
-
-### 🎙️ Voice AI Assistant
-Interactive voice assistant with speech recognition and intelligent responses.
-
-### 🌐 Personal Portfolio Website
-Modern responsive portfolio showcasing projects, skills, and achievements.
-
----
-
-## 📊 GitHub Stats
+## 🟣GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ujjwal540&show_icons=true&theme=tokyonight&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ujjwal540&theme=radical" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwal540&layout=compact&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwal540&layout=compact&theme=radical" />
+
+---
+</div>
+
+## 🔥Streak & Activity 
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ujjwal540&theme=radical&hide_border=true" />
+
+</div>
+
+
+## 📊 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjwal540&theme=redical&hide_border=true&area=true" />
 
 </div>
 
 ---
 
-## 🔥 GitHub Streak
+
+---
+
+## 📫 Connect With Me
+
+- 💼 GitHub: https://github.com/ujjwal540  
+- 🌐 Portfolio: (https://ujjwal540.github.io/portfolio/)
+- 📧 Email: (karnujjwalkumar5@gmail.com)  
+
+---
+
+
+
+## ⚡ MOTTO
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ujjwal540&theme=tokyonight"/>
+> 🔥 “Build. Break. Learn. Repeat.” 🔥  
 
 </div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjwal540&theme=tokyo-night"/>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ujjwal540&theme=tokyonight&no-frame=true&row=1&column=7"/>
-
-</div>
-
----
-
-## 🌱 Currently Learning
-
-- Agentic AI Systems
-- LangGraph
-- Advanced RAG Architectures
-- Cloud Deployment
-- Production AI Applications
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-<a href="https://github.com/ujjwal540">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="YOUR_LINKEDIN_LINK">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
-
----
-
-## 👀 Profile Views
-
-<img src="https://komarev.com/ghpvc/?username=ujjwal540&label=Profile%20Views&color=0e75b6&style=flat"/>
-
----
-
-<div align="center">
-
-### 💡 Building AI solutions that transform ideas into impactful applications.
-
-⭐ Thanks for visiting my profile!
-
-</div>
-```
