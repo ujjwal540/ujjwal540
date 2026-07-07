@@ -11,9 +11,9 @@ Aspiring AI researcher with a passion for developing intelligent systems and app
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=900&lines=AI+Research+Engineer;Machine+Learning+Engineer;Computer+Vision+Developer;LLM+%7C+RAG+%7C+AI+Agents;Electronics+%2B+Artificial+Intelligence" />
 </p>
 
+## 👨‍💻 About Me
 
 <img align="right" alt="AI Engineer" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
-### 👨‍💻 About Me
 
 🔹 IEEE Best Paper Award Recipient
 
@@ -33,6 +33,28 @@ Aspiring AI researcher with a passion for developing intelligent systems and app
 
 
 📍 Nepal 🇳🇵
+
+---
+
+## 📚 Research Publications
+
+### An Efficient Deep Learning Based Mobile Application for Pigeon Pea Disease Classification
+
+**Publisher:** IEEE
+
+**Digital Library:** IEEE Xplore
+
+**Research Area:** Deep Learning • Computer Vision • Mobile Application • Agriculture AI
+
+**Paper:** https://ieeexplore.ieee.org/document/11485179
+
+## 🏆 Awards & Achievements
+
+- IEEE Best Paper Award Recipient
+- IEEE Published Researcher
+- AI Research in Educational Technology
+
+---
 
 ## 🛠️ Tech Stack
 
@@ -111,3 +133,5 @@ Aspiring AI researcher with a passion for developing intelligent systems and app
 > 🔥 “Build. Break. Learn. Repeat.” 🔥  
 
 </div>
+
+
