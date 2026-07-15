@@ -83,6 +83,14 @@ Aspiring AI researcher with a passion for developing intelligent systems and app
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00C4CC?style=for-the-badge)
 
 ---
+## ⚙️ GitHub Stack
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+
+---
 ## 🟣GitHub Stats
 
 <div align="center">
@@ -133,5 +141,4 @@ Aspiring AI researcher with a passion for developing intelligent systems and app
 > 🔥 “Build. Break. Learn. Repeat.” 🔥  
 
 </div>
-
 
