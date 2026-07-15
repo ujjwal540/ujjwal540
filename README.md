@@ -83,7 +83,7 @@ Aspiring AI researcher with a passion for developing intelligent systems and app
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00C4CC?style=for-the-badge)
 
 ---
-## ⚙️ GitHub Stack
+## 🟣 GitHub Stack
 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
@@ -91,18 +91,18 @@ Aspiring AI researcher with a passion for developing intelligent systems and app
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 
 ---
-## 🟣GitHub Stats
+
+## 🟣 GitHub Stats
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ujjwal540&theme=radical" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ujjwal540&theme=radical&show_icons=true&hide_border=true&count_private=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwal540&layout=compact&theme=radical" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwal540&layout=compact&theme=radical&hide_border=true" />
 
----
 </div>
 
-## 🔥Streak & Activity 
+## 🔥 Streak & Activity 
 
 <div align="center">
 
